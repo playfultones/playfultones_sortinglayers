@@ -5,7 +5,7 @@ version:          1.0.0
 name:             Sorting Layers
 description:      Module for automatically sorting child components based on their assigned layers.
 website:          https://playfultones.com
-license:          GPL-3.0
+license:          MIT
 dependencies:     juce_gui_basics
 END_JUCE_MODULE_DECLARATION
 */

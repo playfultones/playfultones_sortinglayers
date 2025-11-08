@@ -43,7 +43,6 @@ namespace PlayfulTones
             return a.second < b.second;
         });
 
-        // Apply the sorted order to the actual components
         for (const auto& [comp, layer] : components)
             comp->toFront (false);
     }
